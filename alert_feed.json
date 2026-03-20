@@ -1,0 +1,50 @@
+[
+    {
+        "type": "SUDDEN_DROP",
+        "date": "2026-03-04",
+        "severity": "HIGH",
+        "message": "Wellbeing dropped sharply"
+    },
+    {
+        "type": "SOCIAL_WITHDRAWAL",
+        "date": "2026-03-04",
+        "severity": "MEDIUM",
+        "message": "Low social engagement + poor eye contact"
+    },
+    {
+        "type": "SUDDEN_DROP",
+        "date": "2026-03-05",
+        "severity": "HIGH",
+        "message": "Wellbeing dropped sharply"
+    },
+    {
+        "type": "SOCIAL_WITHDRAWAL",
+        "date": "2026-03-05",
+        "severity": "MEDIUM",
+        "message": "Low social engagement + poor eye contact"
+    },
+    {
+        "type": "SUDDEN_DROP",
+        "date": "2026-03-06",
+        "severity": "HIGH",
+        "message": "Wellbeing dropped sharply"
+    },
+    {
+        "type": "SUSTAINED_LOW",
+        "date": "2026-03-06",
+        "severity": "HIGH",
+        "message": "Wellbeing critically low for 3+ days"
+    },
+    {
+        "type": "SOCIAL_WITHDRAWAL",
+        "date": "2026-03-06",
+        "severity": "MEDIUM",
+        "message": "Low social engagement + poor eye contact"
+    },
+    {
+        "type": "ABSENCE_FLAG",
+        "date": "2026-03-06",
+        "severity": "HIGH",
+        "message": "Student absent for 2+ days"
+    }
+]
