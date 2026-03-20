@@ -1,8 +1,6 @@
 # Behavioral Anomaly & Early Distress Detection
-**Sentio Mind · POC Assignment · Project 5**
 
 GitHub: https://github.com/Sentiodirector/sentio-poc-anomaly-detection.git
-Branch: FirstName_LastName_RollNumber
 
 ---
 
@@ -79,12 +77,6 @@ Compute: mean wellbeing, std wellbeing, mean per trait, most common gaze directi
 - No OpenCV needed — pure Python + numpy
 - Python 3.9+, no Jupyter notebooks
 
-## Libraries
-
-```
-numpy==1.26.4   (everything else is Python stdlib)
-```
-
 ---
 
 ## Submit
@@ -99,9 +91,3 @@ numpy==1.26.4   (everything else is Python stdlib)
 Push to your branch only. Do not touch main.
 
 ---
-
-## Bonus
-
-Peer-comparison anomaly: flag a person whose wellbeing is more than 2 standard deviations below the class average on the same day, even if their personal baseline is also low.
-
-*Sentio Mind · 2026*
